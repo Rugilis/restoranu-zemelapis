@@ -1,0 +1,1606 @@
+[
+  {
+    "id": "node/13476784314",
+    "name": "12o",
+    "lat": 54.693996,
+    "lon": 25.289868,
+    "cuisine": [],
+    "address": "Šeimyniškių g. 19C"
+  },
+  {
+    "id": "node/14305880756",
+    "name": "17 Bistro Bar",
+    "lat": 54.68003,
+    "lon": 25.278765,
+    "cuisine": [
+      "european",
+      "coffee_shop",
+      "breakfast",
+      "regional",
+      "dessert",
+      "bistro",
+      "brunch"
+    ],
+    "address": "Trakų g. 4"
+  },
+  {
+    "id": "node/1664384878",
+    "name": "400 laipsnių",
+    "lat": 54.686535,
+    "lon": 25.279729,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Gedimino pr. 16"
+  },
+  {
+    "id": "node/1578419764",
+    "name": "Ad Astrum",
+    "lat": 54.688984,
+    "lon": 25.27265,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Vasario 16-osios g. 16"
+  },
+  {
+    "id": "node/12095794919",
+    "name": "Agni Food",
+    "lat": 54.679131,
+    "lon": 25.289918,
+    "cuisine": [],
+    "address": "Savičiaus g. 13"
+  },
+  {
+    "id": "node/4713318593",
+    "name": "AJ Šokoladas",
+    "lat": 54.680511,
+    "lon": 25.288441,
+    "cuisine": [],
+    "address": "Didžioji g. 3"
+  },
+  {
+    "id": "node/3089447066",
+    "name": "Amandus",
+    "lat": 54.680802,
+    "lon": 25.297105,
+    "cuisine": [
+      "fusion",
+      "scandinavian",
+      "european"
+    ],
+    "address": "Užupio g. 22"
+  },
+  {
+    "id": "node/4107442302",
+    "name": "Amigo",
+    "lat": 54.682797,
+    "lon": 25.279931,
+    "cuisine": [
+      "mexican",
+      "bistro"
+    ],
+    "address": "Vilniaus g. 28"
+  },
+  {
+    "id": "node/12083734069",
+    "name": "Ararat",
+    "lat": 54.68009,
+    "lon": 25.276921,
+    "cuisine": [],
+    "address": "J. Basanavičiaus g. 3"
+  },
+  {
+    "id": "node/1276493437",
+    "name": "Asia Tasty",
+    "lat": 54.686385,
+    "lon": 25.278448,
+    "cuisine": [],
+    "address": "Jogailos g. 5"
+  },
+  {
+    "id": "node/13703216945",
+    "name": "Asia Viet",
+    "lat": 54.687365,
+    "lon": 25.281773,
+    "cuisine": [
+      "asian"
+    ],
+    "address": "Gedimino pr. 9"
+  },
+  {
+    "id": "node/8929653017",
+    "name": "Augustin",
+    "lat": 54.679319,
+    "lon": 25.288542,
+    "cuisine": [],
+    "address": "Didžioji g. 18"
+  },
+  {
+    "id": "node/268631931",
+    "name": "Balti drambliai",
+    "lat": 54.681521,
+    "lon": 25.280819,
+    "cuisine": [],
+    "address": ""
+  },
+  {
+    "id": "node/892447908",
+    "name": "Balzac",
+    "lat": 54.679212,
+    "lon": 25.289077,
+    "cuisine": [
+      "french"
+    ],
+    "address": "Savičiaus g. 7"
+  },
+  {
+    "id": "node/1694433146",
+    "name": "Bernelių užeiga",
+    "lat": 54.688343,
+    "lon": 25.277433,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Gedimino pr. 19"
+  },
+  {
+    "id": "node/11988059537",
+    "name": "Bernelių Užeiga",
+    "lat": 54.683882,
+    "lon": 25.289608,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Pilies g. 10"
+  },
+  {
+    "id": "node/1390181604",
+    "name": "Bistro 18",
+    "lat": 54.68084,
+    "lon": 25.285292,
+    "cuisine": [
+      "european"
+    ],
+    "address": "Stiklių g. 18"
+  },
+  {
+    "id": "node/4097005742",
+    "name": "Blue Lotus",
+    "lat": 54.679733,
+    "lon": 25.283109,
+    "cuisine": [
+      "indian",
+      "thai"
+    ],
+    "address": "Vokiečių g. 24"
+  },
+  {
+    "id": "node/4304424392",
+    "name": "Bon chop",
+    "lat": 54.679726,
+    "lon": 25.283919,
+    "cuisine": [
+      "steak_house"
+    ],
+    "address": "Vokiečių g. 11"
+  },
+  {
+    "id": "node/9670216512",
+    "name": "Bonocosi",
+    "lat": 54.685096,
+    "lon": 25.279624,
+    "cuisine": [],
+    "address": "Vilniaus g. 18"
+  },
+  {
+    "id": "node/5449001280",
+    "name": "Bonocosì",
+    "lat": 54.688378,
+    "lon": 25.273133,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Gedimino pr. 31"
+  },
+  {
+    "id": "node/1317050314",
+    "name": "Briusly",
+    "lat": 54.684252,
+    "lon": 25.277761,
+    "cuisine": [
+      "chinese"
+    ],
+    "address": "Islandijos g. 4"
+  },
+  {
+    "id": "node/4732866521",
+    "name": "Brond",
+    "lat": 54.679305,
+    "lon": 25.288687,
+    "cuisine": [],
+    "address": "Didžioji g. 18"
+  },
+  {
+    "id": "node/6884271985",
+    "name": "Brussels Mussels",
+    "lat": 54.693308,
+    "lon": 25.289299,
+    "cuisine": [
+      "seafood"
+    ],
+    "address": "Rinktinės g. 5"
+  },
+  {
+    "id": "node/12798453501",
+    "name": "Brussels Mussels",
+    "lat": 54.68632,
+    "lon": 25.279375,
+    "cuisine": [
+      "seafood"
+    ],
+    "address": "Vilniaus g. 17"
+  },
+  {
+    "id": "node/14030657810",
+    "name": "Buffoon",
+    "lat": 54.680429,
+    "lon": 25.282425,
+    "cuisine": [
+      "steak_house"
+    ],
+    "address": "Vokiečių g. 28"
+  },
+  {
+    "id": "node/2053270656",
+    "name": "Böff Steakhouse",
+    "lat": 54.689833,
+    "lon": 25.289675,
+    "cuisine": [
+      "steak"
+    ],
+    "address": "Olimpiečių g. 1"
+  },
+  {
+    "id": "node/2759175651",
+    "name": "Can can",
+    "lat": 54.687674,
+    "lon": 25.275836,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Gedimino pr. 26"
+  },
+  {
+    "id": "node/640410417",
+    "name": "Can Can Pizza",
+    "lat": 54.693555,
+    "lon": 25.276574,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Upės g. 9"
+  },
+  {
+    "id": "node/2303146277",
+    "name": "Carre",
+    "lat": 54.687223,
+    "lon": 25.282094,
+    "cuisine": [],
+    "address": "Gedimino pr. 9"
+  },
+  {
+    "id": "node/14131262176",
+    "name": "Casa Della Pasta",
+    "lat": 54.68009,
+    "lon": 25.283621,
+    "cuisine": [],
+    "address": "Vokiečių g. 13"
+  },
+  {
+    "id": "node/963757927",
+    "name": "Charlie pizza",
+    "lat": 54.683988,
+    "lon": 25.289659,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Pilies g. 8"
+  },
+  {
+    "id": "node/2282022445",
+    "name": "Charlie pizza",
+    "lat": 54.693709,
+    "lon": 25.276322,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Upės g. 9"
+  },
+  {
+    "id": "way/1090775917",
+    "name": "Chačapuri",
+    "lat": 54.681205,
+    "lon": 25.288873,
+    "cuisine": [
+      "georgian"
+    ],
+    "address": "Pilies g. 23"
+  },
+  {
+    "id": "node/3371902368",
+    "name": "City Chef",
+    "lat": 54.68002,
+    "lon": 25.277521,
+    "cuisine": [
+      "american"
+    ],
+    "address": "J. Basanavičiaus g. 1"
+  },
+  {
+    "id": "node/6916403019",
+    "name": "Congress",
+    "lat": 54.690644,
+    "lon": 25.280285,
+    "cuisine": [],
+    "address": "Vilniaus g. 2"
+  },
+  {
+    "id": "node/441292042",
+    "name": "Cozy",
+    "lat": 54.681325,
+    "lon": 25.285186,
+    "cuisine": [],
+    "address": "Šv. Ignoto g. 16"
+  },
+  {
+    "id": "node/4051957889",
+    "name": "D'ECO",
+    "lat": 54.681406,
+    "lon": 25.28615,
+    "cuisine": [],
+    "address": "Dominikonų g. 15"
+  },
+  {
+    "id": "node/268633673",
+    "name": "Da Antonio",
+    "lat": 54.685645,
+    "lon": 25.27934,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Vilniaus g. 23"
+  },
+  {
+    "id": "node/10216936417",
+    "name": "Daily Grill",
+    "lat": 54.694624,
+    "lon": 25.289308,
+    "cuisine": [
+      "grill",
+      "international"
+    ],
+    "address": "Šeimyniškių g. 19"
+  },
+  {
+    "id": "node/1664384960",
+    "name": "Dao sushi",
+    "lat": 54.686379,
+    "lon": 25.279734,
+    "cuisine": [],
+    "address": "Gedimino pr. 16"
+  },
+  {
+    "id": "node/669876354",
+    "name": "Didžioji Kinija",
+    "lat": 54.694405,
+    "lon": 25.276845,
+    "cuisine": [
+      "chinese"
+    ],
+    "address": "Konstitucijos pr. 12"
+  },
+  {
+    "id": "node/12848223601",
+    "name": "Dionysos",
+    "lat": 54.684308,
+    "lon": 25.286221,
+    "cuisine": [
+      "greek"
+    ],
+    "address": "S. Daukanto a. 2A"
+  },
+  {
+    "id": "node/12017125569",
+    "name": "Dirigentai",
+    "lat": 54.68392,
+    "lon": 25.279436,
+    "cuisine": [],
+    "address": "Vilniaus g. 22"
+  },
+  {
+    "id": "node/6884271986",
+    "name": "Downtown Food Hall & Kino Deli",
+    "lat": 54.686506,
+    "lon": 25.275872,
+    "cuisine": [],
+    "address": "A. Smetonos g. 5"
+  },
+  {
+    "id": "node/2082800027",
+    "name": "Draugai",
+    "lat": 54.690273,
+    "lon": 25.280207,
+    "cuisine": [],
+    "address": "Vilniaus g. 4"
+  },
+  {
+    "id": "node/12015397722",
+    "name": "Džiaugsmas",
+    "lat": 54.682928,
+    "lon": 25.280448,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Liejyklos g. 3"
+  },
+  {
+    "id": "node/3710261442",
+    "name": "Ertlio Namas",
+    "lat": 54.681988,
+    "lon": 25.287554,
+    "cuisine": [],
+    "address": "Šv. Jono g. 7"
+  },
+  {
+    "id": "node/1283022809",
+    "name": "Etno dvaras",
+    "lat": 54.683414,
+    "lon": 25.289468,
+    "cuisine": [
+      "lithuanian"
+    ],
+    "address": "Pilies g. 16"
+  },
+  {
+    "id": "node/11603099712",
+    "name": "Etno Dvaras",
+    "lat": 54.6854,
+    "lon": 25.279635,
+    "cuisine": [],
+    "address": "Vilniaus g. 18"
+  },
+  {
+    "id": "node/7764254785",
+    "name": "Farmer and the ocean",
+    "lat": 54.685454,
+    "lon": 25.279319,
+    "cuisine": [],
+    "address": "Vilniaus g. 23"
+  },
+  {
+    "id": "node/5713163734",
+    "name": "Fish & Ale",
+    "lat": 54.680429,
+    "lon": 25.288415,
+    "cuisine": [],
+    "address": "Didžioji g. 3"
+  },
+  {
+    "id": "node/963757883",
+    "name": "Flying Tomato Pizza",
+    "lat": 54.684072,
+    "lon": 25.289677,
+    "cuisine": [],
+    "address": "Pilies g. 8"
+  },
+  {
+    "id": "node/14039056649",
+    "name": "Fork the system",
+    "lat": 54.688366,
+    "lon": 25.273252,
+    "cuisine": [
+      "barbecue"
+    ],
+    "address": "Gedimino pr. 31"
+  },
+  {
+    "id": "node/5910024088",
+    "name": "Gabi",
+    "lat": 54.683044,
+    "lon": 25.290405,
+    "cuisine": [],
+    "address": "Šv. Mykolo g. 6"
+  },
+  {
+    "id": "node/6884282785",
+    "name": "Gang Bei City",
+    "lat": 54.687078,
+    "lon": 25.281989,
+    "cuisine": [],
+    "address": "Gedimino pr. 9"
+  },
+  {
+    "id": "node/12016509457",
+    "name": "Gastronomika",
+    "lat": 54.680022,
+    "lon": 25.290865,
+    "cuisine": [],
+    "address": "Bokšto g. 6"
+  },
+  {
+    "id": "node/2734738413",
+    "name": "Green oasis",
+    "lat": 54.68507,
+    "lon": 25.280987,
+    "cuisine": [
+      "asian"
+    ],
+    "address": "Labdarių g. 8"
+  },
+  {
+    "id": "node/4009648288",
+    "name": "Grey",
+    "lat": 54.684558,
+    "lon": 25.289809,
+    "cuisine": [],
+    "address": "Pilies g. 2"
+  },
+  {
+    "id": "node/6969752585",
+    "name": "Grill London",
+    "lat": 54.679448,
+    "lon": 25.284243,
+    "cuisine": [],
+    "address": "Vokiečių g. 9"
+  },
+  {
+    "id": "node/7806866385",
+    "name": "Grill Terrace",
+    "lat": 54.693955,
+    "lon": 25.276125,
+    "cuisine": [],
+    "address": "Upės g. 9"
+  },
+  {
+    "id": "node/14132965701",
+    "name": "Guacamole",
+    "lat": 54.693342,
+    "lon": 25.273301,
+    "cuisine": [
+      "mexican"
+    ],
+    "address": "Upės g. 6"
+  },
+  {
+    "id": "node/9290676217",
+    "name": "Holy Donut",
+    "lat": 54.685199,
+    "lon": 25.279624,
+    "cuisine": [
+      "donut"
+    ],
+    "address": "Vilniaus g. 18"
+  },
+  {
+    "id": "node/1315873035",
+    "name": "Honkongas",
+    "lat": 54.694987,
+    "lon": 25.28304,
+    "cuisine": [],
+    "address": "Lvivo g. 13"
+  },
+  {
+    "id": "node/2328225364",
+    "name": "Honkongas",
+    "lat": 54.681529,
+    "lon": 25.271065,
+    "cuisine": [
+      "chinese"
+    ],
+    "address": "J. Basanavičiaus g. 21"
+  },
+  {
+    "id": "node/9006510817",
+    "name": "Houdini",
+    "lat": 54.688139,
+    "lon": 25.27665,
+    "cuisine": [],
+    "address": "A. Vienuolio g. 4"
+  },
+  {
+    "id": "node/6251223247",
+    "name": "Ibis kitchen",
+    "lat": 54.694153,
+    "lon": 25.288181,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Rinktinės g. 18"
+  },
+  {
+    "id": "node/8096744017",
+    "name": "iLunch",
+    "lat": 54.693803,
+    "lon": 25.288898,
+    "cuisine": [
+      "international"
+    ],
+    "address": "Rinktinės g. 5"
+  },
+  {
+    "id": "node/13056323809",
+    "name": "iLunch",
+    "lat": 54.695035,
+    "lon": 25.276191,
+    "cuisine": [],
+    "address": "Konstitucijos pr. 18B"
+  },
+  {
+    "id": "node/11141904366",
+    "name": "Justa Pasta",
+    "lat": 54.679383,
+    "lon": 25.283404,
+    "cuisine": [],
+    "address": "Vokiečių g. 20"
+  },
+  {
+    "id": "node/13641758001",
+    "name": "Kamikadze Wow",
+    "lat": 54.679913,
+    "lon": 25.279092,
+    "cuisine": [
+      "ramen"
+    ],
+    "address": "Trakų g. 5"
+  },
+  {
+    "id": "node/5559980270",
+    "name": "Kamikadzė",
+    "lat": 54.681815,
+    "lon": 25.278074,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "Klaipėdos g. 1"
+  },
+  {
+    "id": "node/5480180422",
+    "name": "Karčma 1863",
+    "lat": 54.680876,
+    "lon": 25.290215,
+    "cuisine": [
+      "regional",
+      "belarusian"
+    ],
+    "address": "Latako g. 1"
+  },
+  {
+    "id": "node/2759301076",
+    "name": "KAS KAS",
+    "lat": 54.684174,
+    "lon": 25.277968,
+    "cuisine": [
+      "fusion"
+    ],
+    "address": "Islandijos g. 4"
+  },
+  {
+    "id": "node/1674342256",
+    "name": "Katpėdėlė",
+    "lat": 54.687441,
+    "lon": 25.279265,
+    "cuisine": [],
+    "address": "Gedimino pr. 13"
+  },
+  {
+    "id": "way/608109421",
+    "name": "Katpėdėlė",
+    "lat": 54.685062,
+    "lon": 25.289458,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Barboros Radvilaitės g. 2"
+  },
+  {
+    "id": "node/6417318394",
+    "name": "Kebab n Curry",
+    "lat": 54.69333,
+    "lon": 25.281945,
+    "cuisine": [
+      "kebab",
+      "indian"
+    ],
+    "address": "A. Juozapavičiaus g. 4"
+  },
+  {
+    "id": "node/1341152777",
+    "name": "Kiki",
+    "lat": 54.6821,
+    "lon": 25.286187,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Universiteto g. 4"
+  },
+  {
+    "id": "node/14031276957",
+    "name": "Kvevri",
+    "lat": 54.683776,
+    "lon": 25.289595,
+    "cuisine": [],
+    "address": "Pilies g. 10"
+  },
+  {
+    "id": "node/13703216944",
+    "name": "La Empanada",
+    "lat": 54.68746,
+    "lon": 25.281764,
+    "cuisine": [
+      "argentinian"
+    ],
+    "address": "Gedimino pr. 9"
+  },
+  {
+    "id": "node/2811970435",
+    "name": "La Piazza",
+    "lat": 54.679707,
+    "lon": 25.283143,
+    "cuisine": [
+      "french"
+    ],
+    "address": "Vokiečių g. 24"
+  },
+  {
+    "id": "node/5599245482",
+    "name": "La Provence",
+    "lat": 54.679551,
+    "lon": 25.283286,
+    "cuisine": [],
+    "address": "Vokiečių g. 22"
+  },
+  {
+    "id": "node/13531466911",
+    "name": "Le Mans",
+    "lat": 54.681336,
+    "lon": 25.29713,
+    "cuisine": [],
+    "address": "Užupio g. 24"
+  },
+  {
+    "id": "node/7124353286",
+    "name": "Le Travi",
+    "lat": 54.680779,
+    "lon": 25.29787,
+    "cuisine": [],
+    "address": "Užupio g. 19"
+  },
+  {
+    "id": "node/13357986024",
+    "name": "Lodissey Vilnius",
+    "lat": 54.681152,
+    "lon": 25.285206,
+    "cuisine": [],
+    "address": "Dominikonų g. 9"
+  },
+  {
+    "id": "node/963774612",
+    "name": "Lokys",
+    "lat": 54.679938,
+    "lon": 25.286384,
+    "cuisine": [
+      "steak",
+      "regional"
+    ],
+    "address": "Stiklių g. 8"
+  },
+  {
+    "id": "node/10596406607",
+    "name": "Lvovo Gastro Pub",
+    "lat": 54.694718,
+    "lon": 25.282905,
+    "cuisine": [],
+    "address": "Lvivo g. 12"
+  },
+  {
+    "id": "node/6251223249",
+    "name": "Maisto ritmu",
+    "lat": 54.695668,
+    "lon": 25.288466,
+    "cuisine": [],
+    "address": "Rinktinės g. 5A"
+  },
+  {
+    "id": "node/7039535985",
+    "name": "Manami",
+    "lat": 54.686471,
+    "lon": 25.279661,
+    "cuisine": [],
+    "address": "Vilniaus g. 10"
+  },
+  {
+    "id": "node/6040207485",
+    "name": "Mangal Men",
+    "lat": 54.684792,
+    "lon": 25.291087,
+    "cuisine": [],
+    "address": "Barboros Radvilaitės g. 5"
+  },
+  {
+    "id": "node/1422020599",
+    "name": "Mano GURU",
+    "lat": 54.684788,
+    "lon": 25.279589,
+    "cuisine": [],
+    "address": "Vilniaus g. 22"
+  },
+  {
+    "id": "node/2759240242",
+    "name": "Marché de Provence",
+    "lat": 54.681512,
+    "lon": 25.288242,
+    "cuisine": [
+      "french"
+    ],
+    "address": "Pilies g. 27"
+  },
+  {
+    "id": "node/2759301073",
+    "name": "Markus ir Ko",
+    "lat": 54.680018,
+    "lon": 25.285888,
+    "cuisine": [
+      "steak_house"
+    ],
+    "address": "M. Antokolskio g. 13"
+  },
+  {
+    "id": "node/5185914653",
+    "name": "Mason restoranas",
+    "lat": 54.679136,
+    "lon": 25.288576,
+    "cuisine": [],
+    "address": "Savičiaus g. 3"
+  },
+  {
+    "id": "node/8515251417",
+    "name": "Maurizio",
+    "lat": 54.679226,
+    "lon": 25.287113,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Didžioji g. 19"
+  },
+  {
+    "id": "node/9290833062",
+    "name": "Meat Lovers Pub",
+    "lat": 54.683633,
+    "lon": 25.283091,
+    "cuisine": [
+      "burger",
+      "steak_house"
+    ],
+    "address": "Liejyklos g. 8"
+  },
+  {
+    "id": "node/5462917551",
+    "name": "Meat SteakHouse",
+    "lat": 54.691795,
+    "lon": 25.288326,
+    "cuisine": [
+      "steak_house"
+    ],
+    "address": "A. Juozapavičiaus g. 13"
+  },
+  {
+    "id": "node/11603099713",
+    "name": "Meating Room",
+    "lat": 54.685541,
+    "lon": 25.279635,
+    "cuisine": [
+      "steak_house"
+    ],
+    "address": "Vilniaus g. 18"
+  },
+  {
+    "id": "node/2759211004",
+    "name": "Mykolo 4",
+    "lat": 54.683141,
+    "lon": 25.290116,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Šv. Mykolo g. 4"
+  },
+  {
+    "id": "node/4698660174",
+    "name": "Namaste India",
+    "lat": 54.682739,
+    "lon": 25.276956,
+    "cuisine": [],
+    "address": "K. Kalinausko g. 2B"
+  },
+  {
+    "id": "node/14038755297",
+    "name": "Nanto maisto studija",
+    "lat": 54.681799,
+    "lon": 25.289328,
+    "cuisine": [
+      "japanese",
+      "ramen",
+      "sushi"
+    ],
+    "address": "Pilies g. 34"
+  },
+  {
+    "id": "node/2282022365",
+    "name": "Neries vingis",
+    "lat": 54.693139,
+    "lon": 25.276923,
+    "cuisine": [],
+    "address": "Upės g. 5"
+  },
+  {
+    "id": "node/31453209",
+    "name": "Neringa Restoranas",
+    "lat": 54.687965,
+    "lon": 25.275767,
+    "cuisine": [],
+    "address": "Gedimino pr. 23"
+  },
+  {
+    "id": "node/12015381058",
+    "name": "Nineteen18",
+    "lat": 54.681238,
+    "lon": 25.285571,
+    "cuisine": [],
+    "address": "Dominikonų g. 11"
+  },
+  {
+    "id": "node/7262835127",
+    "name": "Oišy",
+    "lat": 54.679947,
+    "lon": 25.278266,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "Trakų g. 2"
+  },
+  {
+    "id": "node/13104231748",
+    "name": "Omakase",
+    "lat": 54.683701,
+    "lon": 25.2827,
+    "cuisine": [
+      "sushi"
+    ],
+    "address": "Liejyklos g. 8"
+  },
+  {
+    "id": "node/2518588158",
+    "name": "One for All",
+    "lat": 54.680498,
+    "lon": 25.295017,
+    "cuisine": [],
+    "address": "Užupio g. 10"
+  },
+  {
+    "id": "node/984412372",
+    "name": "Oranžinis baras",
+    "lat": 54.69399,
+    "lon": 25.275845,
+    "cuisine": [],
+    "address": "Upės g. 9"
+  },
+  {
+    "id": "node/12820447701",
+    "name": "OSH Halal",
+    "lat": 54.684592,
+    "lon": 25.284549,
+    "cuisine": [],
+    "address": "L. Stuokos-Gucevičiaus g. 7"
+  },
+  {
+    "id": "node/4640172327",
+    "name": "Osteria da Luca",
+    "lat": 54.681104,
+    "lon": 25.272529,
+    "cuisine": [
+      "italian",
+      "italian_pizza"
+    ],
+    "address": "J. Basanavičiaus g. 15"
+  },
+  {
+    "id": "node/2365571430",
+    "name": "Pabo Latino",
+    "lat": 54.679808,
+    "lon": 25.278705,
+    "cuisine": [],
+    "address": "Trakų g. 3"
+  },
+  {
+    "id": "node/2303146274",
+    "name": "Pachamama Dinner Club",
+    "lat": 54.687533,
+    "lon": 25.281451,
+    "cuisine": [
+      "burger",
+      "peruvian"
+    ],
+    "address": "Gedimino pr. 9"
+  },
+  {
+    "id": "node/1276006242",
+    "name": "Paslėpti Receptai",
+    "lat": 54.686845,
+    "lon": 25.282273,
+    "cuisine": [],
+    "address": "Gedimino pr. 7"
+  },
+  {
+    "id": "node/4798312551",
+    "name": "Paupio 12",
+    "lat": 54.679772,
+    "lon": 25.297533,
+    "cuisine": [],
+    "address": "Paupio g. 12"
+  },
+  {
+    "id": "node/12610204403",
+    "name": "Piazza",
+    "lat": 54.69463,
+    "lon": 25.274731,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Konstitucijos pr. 20"
+  },
+  {
+    "id": "node/6965005385",
+    "name": "Pilies Katpėdėlė",
+    "lat": 54.684021,
+    "lon": 25.289661,
+    "cuisine": [],
+    "address": "Pilies g. 8"
+  },
+  {
+    "id": "node/6251223246",
+    "name": "Pitarija „Fire Place“",
+    "lat": 54.694574,
+    "lon": 25.288042,
+    "cuisine": [
+      "asian"
+    ],
+    "address": "Šeimyniškių g. 17"
+  },
+  {
+    "id": "node/4873505123",
+    "name": "Pizzaland",
+    "lat": 54.68002,
+    "lon": 25.27868,
+    "cuisine": [
+      "italian",
+      "breakfast",
+      "pizza",
+      "diner",
+      "italian_pizza"
+    ],
+    "address": "Trakų g. 4"
+  },
+  {
+    "id": "node/5841265289",
+    "name": "Plus Plus Plus Gastrobaras",
+    "lat": 54.682161,
+    "lon": 25.2798,
+    "cuisine": [
+      "kebab"
+    ],
+    "address": "Vilniaus g. 39"
+  },
+  {
+    "id": "node/4891547253",
+    "name": "Podvalas",
+    "lat": 54.693205,
+    "lon": 25.277025,
+    "cuisine": [
+      "lithuanian",
+      "polish"
+    ],
+    "address": "Upės g. 5"
+  },
+  {
+    "id": "node/268633617",
+    "name": "Pomodoro Pizza & Pasta",
+    "lat": 54.686179,
+    "lon": 25.27939,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Vilniaus g. 17"
+  },
+  {
+    "id": "node/2121911075",
+    "name": "Prie angelo",
+    "lat": 54.680453,
+    "lon": 25.295323,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Užupio g. 9"
+  },
+  {
+    "id": "node/3053040067",
+    "name": "Prie Neries",
+    "lat": 54.691786,
+    "lon": 25.283621,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Žvejų g. 2"
+  },
+  {
+    "id": "node/4764696045",
+    "name": "Pronto Pizza",
+    "lat": 54.680674,
+    "lon": 25.296331,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Užupio g. 13"
+  },
+  {
+    "id": "node/325167470",
+    "name": "Protėviai",
+    "lat": 54.685439,
+    "lon": 25.28467,
+    "cuisine": [],
+    "address": "Odminių g. 3"
+  },
+  {
+    "id": "node/835234757",
+    "name": "Puaro",
+    "lat": 54.67987,
+    "lon": 25.285811,
+    "cuisine": [],
+    "address": "M. Antokolskio g. 13"
+  },
+  {
+    "id": "node/14030649866",
+    "name": "Rabbit Hole",
+    "lat": 54.679654,
+    "lon": 25.283163,
+    "cuisine": [],
+    "address": "Vokiečių g. 24"
+  },
+  {
+    "id": "node/1614157468",
+    "name": "Radharane",
+    "lat": 54.687872,
+    "lon": 25.274296,
+    "cuisine": [
+      "indian"
+    ],
+    "address": "Gedimino pr. 32"
+  },
+  {
+    "id": "node/2297666879",
+    "name": "Restaurant Telegrafas",
+    "lat": 54.684988,
+    "lon": 25.285585,
+    "cuisine": [],
+    "address": "Universiteto g. 14"
+  },
+  {
+    "id": "node/1219490817",
+    "name": "Riverside",
+    "lat": 54.694699,
+    "lon": 25.274694,
+    "cuisine": [],
+    "address": "Konstitucijos pr. 20"
+  },
+  {
+    "id": "node/7063026185",
+    "name": "Room 12",
+    "lat": 54.686623,
+    "lon": 25.28151,
+    "cuisine": [],
+    "address": "Gedimino pr. 12"
+  },
+  {
+    "id": "node/6884305085",
+    "name": "RoseHip Vegan Bistro - Pylimo",
+    "lat": 54.680133,
+    "lon": 25.277933,
+    "cuisine": [],
+    "address": "Pylimo g. 22D"
+  },
+  {
+    "id": "node/1436979890",
+    "name": "Royal Village",
+    "lat": 54.694311,
+    "lon": 25.283471,
+    "cuisine": [],
+    "address": "Šeimyniškių g. 3"
+  },
+  {
+    "id": "node/1599323169",
+    "name": "Ryžių jūra",
+    "lat": 54.681482,
+    "lon": 25.284816,
+    "cuisine": [],
+    "address": "Šv. Ignoto g. 14"
+  },
+  {
+    "id": "node/6889282585",
+    "name": "Saigon",
+    "lat": 54.689169,
+    "lon": 25.275838,
+    "cuisine": [],
+    "address": "A. Jakšto g. 7"
+  },
+  {
+    "id": "node/11831290502",
+    "name": "Sakai Ramen",
+    "lat": 54.680091,
+    "lon": 25.276808,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "J. Basanavičiaus g. 3"
+  },
+  {
+    "id": "node/268631673",
+    "name": "San Valentino",
+    "lat": 54.68063,
+    "lon": 25.282264,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Vilniaus g. 47"
+  },
+  {
+    "id": "node/1219490879",
+    "name": "Seklyčia",
+    "lat": 54.693876,
+    "lon": 25.276016,
+    "cuisine": [],
+    "address": "Upės g. 9"
+  },
+  {
+    "id": "node/6183078687",
+    "name": "Selfish Bistro",
+    "lat": 54.684514,
+    "lon": 25.27929,
+    "cuisine": [
+      "seafood"
+    ],
+    "address": "Vilniaus g. 29"
+  },
+  {
+    "id": "node/268636070",
+    "name": "Senatorių kolonos",
+    "lat": 54.686482,
+    "lon": 25.285795,
+    "cuisine": [],
+    "address": "Tilto g. 2A"
+  },
+  {
+    "id": "node/6251223248",
+    "name": "Sigmutė",
+    "lat": 54.691781,
+    "lon": 25.288042,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "A. Juozapavičiaus g. 13"
+  },
+  {
+    "id": "node/8084606017",
+    "name": "Solt Dining",
+    "lat": 54.692444,
+    "lon": 25.289468,
+    "cuisine": [],
+    "address": "Rinktinės g. 3"
+  },
+  {
+    "id": "node/4248202576",
+    "name": "Soya",
+    "lat": 54.688248,
+    "lon": 25.276704,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "A. Vienuolio g. 4"
+  },
+  {
+    "id": "node/12112952301",
+    "name": "Spaguetteria",
+    "lat": 54.684602,
+    "lon": 25.279274,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Vilniaus g. 29"
+  },
+  {
+    "id": "node/1740461592",
+    "name": "Spyros Metaxa",
+    "lat": 54.684067,
+    "lon": 25.289351,
+    "cuisine": [],
+    "address": "Pilies g. 5"
+  },
+  {
+    "id": "node/669545288",
+    "name": "Stebuklai",
+    "lat": 54.685169,
+    "lon": 25.2852,
+    "cuisine": [],
+    "address": "L. Stuokos-Gucevičiaus g. 1"
+  },
+  {
+    "id": "node/963774608",
+    "name": "Stikliai",
+    "lat": 54.68051,
+    "lon": 25.286092,
+    "cuisine": [],
+    "address": "Gaono g. 7"
+  },
+  {
+    "id": "node/1390181611",
+    "name": "Stiklių aludė",
+    "lat": 54.680469,
+    "lon": 25.286025,
+    "cuisine": [],
+    "address": "Gaono g. 7"
+  },
+  {
+    "id": "node/5904042685",
+    "name": "Stokholmas",
+    "lat": 54.695983,
+    "lon": 25.274063,
+    "cuisine": [
+      "local"
+    ],
+    "address": "Konstitucijos pr. 20A"
+  },
+  {
+    "id": "node/325165031",
+    "name": "Sue's Indian Raja",
+    "lat": 54.685607,
+    "lon": 25.28479,
+    "cuisine": [
+      "indian"
+    ],
+    "address": "Odminių g. 3"
+  },
+  {
+    "id": "way/608109440",
+    "name": "Sugamour",
+    "lat": 54.68481,
+    "lon": 25.295271,
+    "cuisine": [],
+    "address": "Barboros Radvilaitės g. 8"
+  },
+  {
+    "id": "node/1219490941",
+    "name": "Sushi inn",
+    "lat": 54.694217,
+    "lon": 25.2761,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "Upės g. 9"
+  },
+  {
+    "id": "node/13248032645",
+    "name": "Sushi Lounge",
+    "lat": 54.68102,
+    "lon": 25.283947,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "Dominikonų g. 6"
+  },
+  {
+    "id": "node/13296266181",
+    "name": "Sushi Masters",
+    "lat": 54.683604,
+    "lon": 25.282723,
+    "cuisine": [
+      "sushi"
+    ],
+    "address": "Liejyklos g. 8"
+  },
+  {
+    "id": "node/14132887874",
+    "name": "Sushi Out",
+    "lat": 54.693377,
+    "lon": 25.273261,
+    "cuisine": [
+      "asian"
+    ],
+    "address": "Upės g. 6"
+  },
+  {
+    "id": "node/1672134355",
+    "name": "Tabera",
+    "lat": 54.689083,
+    "lon": 25.281622,
+    "cuisine": [],
+    "address": "Vilniaus g. 6"
+  },
+  {
+    "id": "node/10159073418",
+    "name": "Tachi Machi - Japoniški Okonomiyaki",
+    "lat": 54.680299,
+    "lon": 25.275288,
+    "cuisine": [
+      "japanese"
+    ],
+    "address": "J. Basanavičiaus g. 9A"
+  },
+  {
+    "id": "node/660468693",
+    "name": "Teatro kavinė",
+    "lat": 54.68082,
+    "lon": 25.273344,
+    "cuisine": [],
+    "address": "J. Basanavičiaus g. 13"
+  },
+  {
+    "id": "node/2517718297",
+    "name": "Tempo",
+    "lat": 54.682347,
+    "lon": 25.279669,
+    "cuisine": [
+      "mediterranean"
+    ],
+    "address": "Vilniaus g. 39"
+  },
+  {
+    "id": "node/2811970432",
+    "name": "The Smoke House",
+    "lat": 54.679295,
+    "lon": 25.28355,
+    "cuisine": [
+      "international"
+    ],
+    "address": "Vokiečių g. 18A"
+  },
+  {
+    "id": "node/4713744101",
+    "name": "The town steakhouse",
+    "lat": 54.687702,
+    "lon": 25.275668,
+    "cuisine": [],
+    "address": "Gedimino pr. 26"
+  },
+  {
+    "id": "node/1317755312",
+    "name": "Tiflisi",
+    "lat": 54.686166,
+    "lon": 25.275023,
+    "cuisine": [
+      "georgian"
+    ],
+    "address": "A. Stulginskio g. 8"
+  },
+  {
+    "id": "node/772801413",
+    "name": "Trattoria di Ravello",
+    "lat": 54.682841,
+    "lon": 25.28937,
+    "cuisine": [
+      "italian"
+    ],
+    "address": "Pilies g. 20"
+  },
+  {
+    "id": "node/6627688685",
+    "name": "Upė",
+    "lat": 54.684924,
+    "lon": 25.292863,
+    "cuisine": [],
+    "address": "Maironio g. 1"
+  },
+  {
+    "id": "node/12507115424",
+    "name": "Uzbek House Tashkent 1",
+    "lat": 54.694281,
+    "lon": 25.277134,
+    "cuisine": [],
+    "address": "Konstitucijos pr. 12"
+  },
+  {
+    "id": "node/325089725",
+    "name": "Užupio kavinė",
+    "lat": 54.680528,
+    "lon": 25.292906,
+    "cuisine": [],
+    "address": "Užupio g. 2"
+  },
+  {
+    "id": "way/88582752",
+    "name": "Užupio picerija",
+    "lat": 54.680135,
+    "lon": 25.295292,
+    "cuisine": [
+      "pizza"
+    ],
+    "address": "Paupio g. 3"
+  },
+  {
+    "id": "node/1432729895",
+    "name": "Valgykla",
+    "lat": 54.686372,
+    "lon": 25.273986,
+    "cuisine": [],
+    "address": "Pamėnkalnio g. 11"
+  },
+  {
+    "id": "node/5228861892",
+    "name": "Valgykla „Sodžius“",
+    "lat": 54.687536,
+    "lon": 25.275733,
+    "cuisine": [],
+    "address": "Gedimino pr. 26"
+  },
+  {
+    "id": "node/13657652512",
+    "name": "Vynas ir čeburekai",
+    "lat": 54.680849,
+    "lon": 25.297376,
+    "cuisine": [],
+    "address": "Užupio g. 22"
+  },
+  {
+    "id": "node/325092832",
+    "name": "Vyninė Saint Germain",
+    "lat": 54.682186,
+    "lon": 25.291308,
+    "cuisine": [
+      "french"
+    ],
+    "address": "Literatų g. 9"
+  },
+  {
+    "id": "node/13703216943",
+    "name": "Yalda",
+    "lat": 54.687477,
+    "lon": 25.281655,
+    "cuisine": [],
+    "address": "Gedimino pr. 9"
+  },
+  {
+    "id": "node/908251204",
+    "name": "Zhangas",
+    "lat": 54.693406,
+    "lon": 25.281593,
+    "cuisine": [
+      "chinese"
+    ],
+    "address": "A. Juozapavičiaus g. 2"
+  },
+  {
+    "id": "way/112185057",
+    "name": "Žalias namas",
+    "lat": 54.684775,
+    "lon": 25.284527,
+    "cuisine": [],
+    "address": "L. Stuokos-Gucevičiaus g. 5"
+  },
+  {
+    "id": "node/835234761",
+    "name": "Žemaičiai",
+    "lat": 54.679763,
+    "lon": 25.283096,
+    "cuisine": [
+      "regional"
+    ],
+    "address": "Vokiečių g. 24"
+  }
+]
