@@ -2,6 +2,12 @@
 
 Vilniaus centro restoranų žemėlapis. Vietų galima ieškoti pagal pavadinimą, gatvę ar virtuvę, filtruoti pagal virtuvę ir išsaugoti naršyklėje. Kiekviena kortelė turi maršruto nuorodą.
 
+## Peržiūra
+
+[Atidaryti „Prie stalo“ žemėlapį](https://5ccb4bcdeb088191996d15947b41cf3f--3000--preview.chatgpt.site/)
+
+Peržiūra veikia, kol paleista „Codex Cloud“ aplinka. Jai atidaryti prisijunk prie šio pokalbio „ChatGPT“ paskyros.
+
 ## Paleidimas
 
 ```sh
