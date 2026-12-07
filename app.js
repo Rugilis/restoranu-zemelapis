@@ -38,7 +38,7 @@ if (window.L) {
     mapMessage.textContent = 'Nepavyko įkelti dalies žemėlapio.'
   }).on('loading', () => { mapMessage.hidden = true }).addTo(map)
   markerLayer = L.layerGroup().addTo(map)
-  pin = L.divIcon({ className: 'marker', html: '•', iconSize: [21, 21] })
+  pin = L.divIcon({ className: 'marker', html: '', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -11] })
 } else {
   mapMessage.hidden = false
   mapMessage.textContent = 'Žemėlapis nepasiekiamas. Restoranų ieškok sąraše.'
@@ -53,7 +53,7 @@ function routeLink(place) {
   link.href = directions(place)
   link.target = '_blank'
   link.rel = 'noopener'
-  link.textContent = 'Maršrutas ↗'
+  link.textContent = 'Maršrutas'
   return link
 }
 

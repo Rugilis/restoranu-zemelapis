@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6f0">
+  <meta name="theme-color" content="#182e28">
   <title>Prie stalo — Vilniaus restoranai</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./"><span aria-hidden="true">✦</span> Prie stalo</a>
-    <span class="city">Vilnius, Lietuva</span>
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✦</span> Prie stalo</a>
+    <span class="city"><span aria-hidden="true"></span> Vilnius, Lietuva</span>
   </header>
   <main>
     <aside class="sidebar" aria-labelledby="title">
@@ -21,10 +21,10 @@
         <h1 id="title">Kur valgysim?</h1>
         <p>Atrask restoranus Vilniaus centre.</p>
         <label for="search">Paieška</label>
-        <input id="search" type="search" placeholder="Pavadinimas, gatvė, virtuvė…" autocomplete="off">
+        <div class="search-field"><input id="search" type="search" placeholder="Pavadinimas, gatvė, virtuvė…" autocomplete="off"></div>
         <div class="filters">
           <div><label for="cuisine">Virtuvė</label><select id="cuisine"><option value="">Visos virtuvės</option></select></div>
-          <button type="button" id="favorites" aria-pressed="false">♡ Išsaugoti</button>
+          <button type="button" id="favorites" aria-pressed="false"><span aria-hidden="true">♡</span> Išsaugoti</button>
         </div>
       </div>
       <p class="count" id="status" role="status">Kraunami restoranai…</p>
@@ -33,7 +33,7 @@
     </aside>
     <section class="map-panel" aria-label="Restoranų žemėlapis">
       <div id="map"></div>
-      <button id="reset" type="button" hidden>Rodyti rezultatus žemėlapyje</button>
+      <button id="reset" type="button" hidden>Rodyti visas rastas vietas</button>
       <p id="map-message" role="status" hidden></p>
     </section>
   </main>
